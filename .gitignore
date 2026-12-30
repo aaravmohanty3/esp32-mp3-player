@@ -1,0 +1,16 @@
+# mac system files
+.DS_Store
+
+# arduino build files
+build/
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+
+# vs Code
+.vscode/
+
+# platform io
+.pio/
