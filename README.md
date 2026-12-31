@@ -20,6 +20,7 @@ This is an open source, portable MP3 player built using an ESP32 and includes a 
 | Charging Module | TP4056 with Protection Circuit |
 | Boost Converter | AA306-C |
 | Storage | 8GB microSD Card |
+
 For the full detailed hardware list read > hardware/components.md
 
 ## STRUCTURE
