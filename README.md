@@ -24,11 +24,20 @@ This is an open source, portable MP3 player built using an ESP32 and includes a 
 For the full detailed hardware list read > hardware/components.md
 
 ## STRUCTURE
-- src/ - Source Code
-- hardware/ - Circuit Diagrams & Wiring
-- cad/ - 3D models and files
-- docs/ - Assembly instructions & notes
-- media/ - Product photos
+
+```
+esp32-mp3-player/
+│
+├── docs/ # Assembly instructions & notes
+├── hardware/ # Circuit Diagrams & Wiring
+├── src/ # Source Code
+├── cad/ # 3D models and files
+├── media/ # Product photos
+│
+├── platformio.ini
+├── .gitignore
+└── README.md
+```
 
 ## CURRENT STATUS
 In Development
