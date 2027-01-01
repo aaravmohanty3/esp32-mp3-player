@@ -1,5 +1,6 @@
 # ESP32 MP3 Player
-This is an open source, portable MP3 player built using an ESP32 and includes a custom 3D-printed case/enclosure and physical music control buttons.
+This is an open source, MP3 player built using an ESP32 and includes a custom 3D-printed semi-case and physical music control buttons.
+With version 1, the style of the enclosure is more open with visible electronics so I would NOT recommend moving it around a lot. I do plan on a more compact design and true portable safe case in version 2 by February or possibly January
 
 ## FEATURES 
 - MP3 using a DFPlayer Mini
@@ -8,7 +9,7 @@ This is an open source, portable MP3 player built using an ESP32 and includes a 
 - Physical push-buttons for music controls
 - Rechargeable 1S LiPo 
 - USB-C charging
-- 3D printed enclosure
+- 3D printed case
 
 ## HARDWARE
 | Component | Model |
@@ -31,7 +32,7 @@ esp32-mp3-player/
 ├── docs/ # Assembly instructions & notes
 ├── hardware/ # Circuit Diagrams & Wiring & Component List
 ├── src/ # Source Code
-├── cad/ # 3D models and files
+├── cad/ # 3D models and files for the case
 ├── media/ # Product photos
 │
 ├── platformio.ini
