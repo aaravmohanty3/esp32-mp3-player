@@ -6,7 +6,7 @@ This is an open source, portable MP3 player built using an ESP32 and includes a 
 - 0.96" OLED Display to show music info
 - Potentiometer for volume controls
 - Physical push-buttons for music controls
-- Rechargeable 18650 cell
+- Rechargeable 1S LiPo 
 - USB-C charging
 - 3D printed enclosure
 
@@ -16,7 +16,7 @@ This is an open source, portable MP3 player built using an ESP32 and includes a 
 | Microcontroller | ESP32 DevKit V1 |
 | Audio Module | DFPlayer Mini |
 | Display | 0.96" SSD1306 OLED |
-| Battery | 18650 Li-ion Cell |
+| Battery | 1S 3.7V Li-Po |
 | Charging Module | TP4056 with Protection Circuit |
 | Boost Converter | AA306-C |
 | Storage | 8GB microSD Card |
