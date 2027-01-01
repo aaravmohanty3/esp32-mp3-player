@@ -5,7 +5,7 @@
 | Microcontroller | ESP32 Devkit V1 (ESP32-WROOM-32) | 1 |
 | MP3 Controller | DFPlayer Mini | 1 |
 | Display | I2C 0.96" OLED SSD1306 128x64 | 1 |
-| Rotary Encoder | AB024 KY-040 | 1 |
+| Potentiometer | WL B10K Potentiometer | 1 |
 | Push Buttons | 6mm x 6mm Tactile Push Button | 4 |
 | Battery | 18650 Li-ion Cell 3.7V | 1 |
 | Battery Holder | Single 18650 Holder | 1 |
