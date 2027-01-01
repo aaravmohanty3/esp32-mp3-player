@@ -4,7 +4,7 @@ This is an open source, portable MP3 player built using an ESP32 and includes a 
 ## FEATURES 
 - MP3 using a DFPlayer Mini
 - 0.96" OLED Display to show music info
-- Rotary encoder for volume controls
+- Potentiometer for volume controls
 - Physical push-buttons for music controls
 - Rechargeable 18650 cell
 - USB-C charging
