@@ -40,7 +40,7 @@ esp32-mp3-player/
 ```
 
 ## CURRENT STATUS
-In Development
+In Development - Possible Release V1: 5/1/27
 
 ## CREDITS
 > Created by Aarav Mohanty
