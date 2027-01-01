@@ -7,7 +7,7 @@
 | Display | I2C 0.96" OLED SSD1306 128x64 | 1 |
 | Potentiometer | WL B10K Potentiometer | 1 |
 | Push Buttons | 6mm x 6mm Tactile Push Button | 4 |
-| Battery | 1000mAh 1S LiPo 3.7V | 1 |
+| Battery | 103450 2000mAh 1S LiPo 3.7V | 1 |
 | Charging Module | TP4056 USB-C & Protection | 1 |
 | Boost Convertor | DC-DC AA306-C Type C | 1 |
 | Power Switch | KCD1-101 Rocker Switch | 1 |
